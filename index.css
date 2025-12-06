@@ -1,0 +1,164 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+.header img {
+    width: 55px;
+    height: 38px;
+
+}
+
+.slider img {
+    width: 300px;
+    height: 600px;
+    object-fit: cover !important;
+}
+
+.introduction .flex img {
+    width: 100%;
+    height: 385px;
+    box-sizing: border-box;
+    object-fit: cover;
+}
+
+.introduction .flex p {
+    text-align: justify;
+}
+
+.document h2 {
+    text-shadow: 2px 1px 4px black;
+}
+
+.document .card img {
+    width: 100%;
+    height: 270px;
+}
+
+.interview h2 {
+    text-shadow: 2px 1px 4px black;
+}
+
+.gallery h2 {
+    text-shadow: 2px 1px 4px black;
+}
+
+.gallery .card img {
+    width: 100%;
+    height: 270px;
+}
+
+.contact h2 {
+    text-shadow: 2px 1px 4px black;
+}
+
+.contact2 a{
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+}
+
+.card {
+      width: 100%;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: #ffffff;
+      box-shadow: 0 4px 8px black;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+    }
+
+    .introduction .flex img{
+      width: 100%;
+      height: 450px;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: #ffffff;
+      box-shadow: 0 4px 8px black;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .introduction .flex img:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+    }
+
+.document .card-hight{
+     max-height: 230px;
+ 
+}
+
+.document .card-hight2{
+     max-height: 307px;
+ 
+}
+
+.about-section img{
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    object-fit: cover;
+    opacity: 0.6;
+    position: relative;
+}
+.about-section{
+    position: relative;
+}
+.about-section .caption{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+.about-section h3{
+    font-size: 45px;
+    color: red;
+    text-transform: uppercase;
+}
+.about-section h2{
+        font-size: 90px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.tutorials h2{
+    color: green;
+    font-size: 40px;
+    
+}
+.one-card{
+    padding-top: 80px;
+}
+.one-card ul li{
+    font-size: 25px;
+}
+.one-card h2{
+    font-size: 35px;
+}
+.one-card .card{
+    border: 1px solid white;
+    background-color: rgb(255, 254, 254);
+    border-radius: 15px;
+    border-right: 5px solid green;
+    border-left: 5px solid green;
+}
+.one-card .card i{
+    color: blue;
+    font-size: 18px;
+    margin-right: 15px;
+    left: 0;
+}
+.introduction .card-body{
+    height: 400px;
+}
+.introduction .card-body img{
+    height: 400px;
+}
